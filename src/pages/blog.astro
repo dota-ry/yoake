@@ -5,6 +5,7 @@ const allPosts = Object.values(import.meta.glob('./posts/*.md', { eager: true })
 const pageTitle = "私のAstro学習ブログ";
 ---
 <BaseLayout pageTitle={pageTitle}>
+    <h2>私の素晴らしいブログのサブタイトル</h2>
 	<ul>
         {allPosts.map((post: any) => <BlogPost url={post.url} title={post.frontmatter.title} />)}
     </ul>
